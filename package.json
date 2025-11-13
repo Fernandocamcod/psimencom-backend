@@ -1,0 +1,14 @@
+{
+  "name": "psimencom-email",
+  "version": "1.0.0",
+  "description": "Backend seguro para enviar correos desde Psimencom",
+  "main": "api/send-email.js",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "emailjs-com": "^3.2.0"
+  },
+  "author": "Psimencom",
+  "license": "MIT"
+}
